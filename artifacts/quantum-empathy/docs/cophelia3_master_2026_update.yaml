@@ -1,0 +1,229 @@
+CoPhelia3_MasterPlan_2026_Update:
+  meta:
+    title: "For everyone something cloud beautiful nothing"
+    version: "1.3-draft"
+    parent_version: "1.2"
+    parent_generated_on: "2025-07-01"
+    reviewed_on: "2026-08-06"
+    status: "historical_plan_reactivation"
+    update_policy:
+      preserve_parent: true
+      non_destructive: true
+      append_only: true
+      evidence_before_claim: true
+
+  preservation:
+    original_file:
+      status: "immutable_historical_record"
+      interpretation: >
+        2025年7月1日時点における創造意図、期待、仮説、
+        技術環境、社会実装構想を保存した一次資料。
+    prohibited_operations:
+      - "旧日程を現在の日程へ直接書き換えない"
+      - "未達成目標を達成済みとして扱わない"
+      - "推測値を測定値へ変換しない"
+
+  syntax_corrections:
+    citation_policy:
+      invalid_example: '"YAML / Markdown"[2]'
+      valid_structure:
+        value: "YAML / Markdown / 高解像度ビジュアル"
+        evidence_refs: [2]
+    required_validation:
+      - "YAML parser"
+      - "duplicate-key check"
+      - "path existence check"
+      - "date status check"
+
+  historical_goals:
+    gyre_gallery_2026_spring:
+      previous_status: "goal"
+      current_status: "date_expired_unconfirmed"
+      preserve_as: "historical_ambition"
+
+    media_arts_festival_29:
+      previous_status: "goal"
+      current_status: "invalid_target"
+      reason: "該当する第29回公募を確認できない"
+      replacement: "media_art_opportunity_watch"
+
+    taro_award_29:
+      previous_status: "goal"
+      current_status: "application_cycle_completed"
+      replacement: "next_official_call_watch"
+
+    crowdfunding_2025:
+      current_status: "date_expired"
+      required_evidence:
+        - "公開URL"
+        - "実施結果"
+        - "支援総額"
+        - "未実施の場合はその記録"
+
+  active_opportunities:
+    arts_council_tokyo_startup_grant:
+      status: "priority_candidate"
+      application_window:
+        start: "2026-08-25T10:00:00+09:00"
+        end: "2026-09-24T18:00:00+09:00"
+      project_period:
+        start_not_before: "2027-01-01"
+        end_not_after: "2027-12-31"
+      applicant_mode: "individual_or_eligible_group"
+      next_action:
+        - "2027年に公開可能な単一作品へ範囲を限定"
+        - "個人申請か団体申請かを決定"
+        - "会場候補または公開方法を仮決定"
+        - "30万円版の最小予算を作成"
+        - "作品画像・略歴・実施工程を整備"
+
+  exhibition_strategy:
+    primary_working_title: "Nothing Wall"
+    current_stage: "concept_and_evidence_development"
+    venue_strategy:
+      gyre:
+        status: "aspirational_target"
+        booking_or_proposal_route: "unverified"
+      alternatives:
+        - "公募型展示"
+        - "アーティスト・ラン・スペース"
+        - "大学・研究機関との共同展示"
+        - "オンライン公開と小規模物理展示の併用"
+
+  artwork_scope:
+    core_question: >
+      何も所有していない観測者が、
+      記録・失敗・匿名性を通じて
+      作品の意味の共同所有者になり得るか。
+    minimum_public_artifact:
+      - "主作品1点"
+      - "1分映像1本"
+      - "観測者入力インターフェース"
+      - "プロヴェナンスYAML"
+      - "同意と削除依頼の導線"
+      - "日英ステートメント"
+
+  evidence_policy:
+    claim_types:
+      measured:
+        requirement: "測定方法・母数・日時・記録場所を示す"
+      estimated:
+        requirement: "推定方法と不確実性を示す"
+      speculative:
+        requirement: "創作仮説または希望値と明記する"
+      poetic:
+        requirement: "科学的測定を意味しない"
+    remove_or_reclassify:
+      - "influencer expected_engage_prob"
+      - "RadicanTrustを実測値として扱う表現"
+      - "量子用語による因果関係の断定"
+
+  ai_system:
+    architecture:
+      ara_philia3:
+        role:
+          - "詩的発散"
+          - "異質な概念接続"
+          - "作品世界の生成"
+      co_phelia3:
+        role:
+          - "失敗分析"
+          - "倫理監査"
+          - "実装可能性の統合"
+      evidence_keeper:
+        role:
+          - "一次資料確認"
+          - "引用管理"
+          - "事実・推定・比喩の分離"
+      human_reviewer:
+        role:
+          - "最終判断"
+          - "公開同意"
+          - "停止権限"
+
+    model_policy:
+      historical_models:
+        - "gpt-3.5-turbo-1106"
+        - "GPT-4o"
+      production_rule: >
+        モデル名を理念へ固定せず、
+        実行時のprovider、model_id、date、
+        parameters、limitationsを来歴へ記録する。
+      fine_tuning_status: "unverified"
+      required_proof:
+        - "model identifier"
+        - "training or configuration method"
+        - "evaluation result"
+        - "data rights"
+
+  technology_audit:
+    stable_diffusion:
+      recorded_value: "Stable Diffusion 1.6 custom CKPT"
+      status: "ambiguous_identifier"
+      required_fields:
+        - "base model"
+        - "checkpoint SHA-256"
+        - "license"
+        - "training data provenance"
+        - "generation parameters"
+
+    repository:
+      recorded_value: "github.com/Cophelia3/master"
+      status: "existence_and_access_unverified"
+
+    external_paths:
+      status: "placeholder_until_verified"
+      targets:
+        - "./assets/layout_gyre_v1.pdf"
+        - "./assets/sponsor_pitch.pdf"
+        - "./press/press_202507.zip"
+
+  revised_success_metrics:
+    phase_1_evidence:
+      - metric: "completed_primary_artifact"
+        target: 1
+      - metric: "documented_observer_sessions"
+        target: 5
+      - metric: "consented_public_records"
+        target: 3
+      - metric: "reproducible_build"
+        target: 1
+      - metric: "external_review"
+        target: 1
+
+    deferred_metrics:
+      - "visitors: 3000"
+      - "ugc_posts: 1000"
+      - "sns_reach: 1000000"
+      - "international_media_mentions: 3"
+
+  immediate_tasks:
+    priority_1:
+      task: "原本v1.2をimmutableとして保存"
+      output: "historical provenance record"
+
+    priority_2:
+      task: "このv1.3-draft差分を別ファイルとして追加"
+      output: "non-destructive update layer"
+
+    priority_3:
+      task: "Nothing Wallを単一の助成申請可能作品へ縮約"
+      output: "one-page project definition"
+
+    priority_4:
+      task: "2027年実施版30万円予算を作成"
+      output: "grant-ready budget"
+
+    priority_5:
+      task: "5名の観測者による小規模検証"
+      output: "evidence and consent log"
+
+  next_gate:
+    name: "Grant Readiness Review"
+    pass_conditions:
+      - "作品の中心質問が1文で説明できる"
+      - "公開成果物が特定されている"
+      - "会場または公開方法が仮決定している"
+      - "予算と工程が整合している"
+      - "権利・同意・個人情報の処理が定義されている"
+      - "未検証の科学的主張が分離されている"
