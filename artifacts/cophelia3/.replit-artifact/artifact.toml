@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "CoPhelia³"
+description = "CoPhelia³ (Quantum-Empathy Dashboard) — minimal project scaffold. Holds the master plan design document and displays a top-level title page. No dashboard features yet; this is a file-existence scaffold only."
+version = "1.0.0"
+id = "artifacts/cophelia3"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23522
+
+[services.development]
+run = "pnpm --filter @workspace/cophelia3 run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/cophelia3", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/cophelia3/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23522"
+BASE_PATH = "/"

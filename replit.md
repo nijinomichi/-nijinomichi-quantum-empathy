@@ -1,6 +1,6 @@
-# [Project name]
+# CoPhelia³ — Quantum-Empathy Dashboard
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A research-grade empathy-sensing dashboard that fuses quantum-inspired signal processing with affective computing to visualize human emotional states in real time.
 
 ## Run & Operate
 
