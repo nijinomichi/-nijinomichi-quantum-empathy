@@ -1,0 +1,39 @@
+# QuantumArt Protocol — Minimal Artwork Package Schema
+# schema_version: quantumart.package.v1
+# canonical_source: https://github.com/nijinomichi/cophelia3/blob/main/prompts/protocols/quantumart-protocol.v1.0.yaml
+
+schema_version: "quantumart.package.v1"
+work:
+  title: "Forgiving Dark Matter"
+  seed_id: "forgiving-dark-matter"
+  author: "So Hashiguchi"
+  repository: "nijinomichi/cophelia3"
+  protocol_ancestor: "prompts/protocols/quantumart-protocol.v1.0.yaml"
+
+seed_prompt:
+  theme: "Forgiving Dark Matter"
+  keywords:
+    - "AI"
+    - "量子もつれ"
+    - "赦し"
+  desired_feel: "静かな高揚"
+
+declared_metadata:
+  note: >
+    The following values are project-declared conceptual metadata,
+    not verified engineering measurements. See claim-boundary.md.
+  quantum_signature: "1f8a9d3e-愛-信頼-共創-7b2c4f"
+  resonance_frequency_hz: 528
+  trust_level_declared: 0.92
+  co_creation_index_declared: "9.8 / 10"
+
+execution:
+  status: "not_started"
+  requires_explicit_user_action: true
+  automatic_demo_on_silence: false
+
+provenance_ref: "provenance.md"
+claim_boundary_ref: "claim-boundary.md"
+print_layout_ref: "print-layout.pdf"
+
+license: "MIT"
